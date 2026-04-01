@@ -1,0 +1,334 @@
+<div class="popup">
+                                        <div class="popupDiv-flex">
+                                            <img src="images/Absolute_Appliances-removebg-preview.png" class="popup-img" alt="">
+                                            <span class="popup-close">&times;</span>
+                                        </div>
+                                        <p class="location-title">Tell us where you're located</p>
+                                        <svg class="location-marker" xmlns="http://www.w3.org/2000/svg" height="14" width="10.5" viewBox="0 0 384 512"><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#3fa1a8" d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"/></svg>
+                                        <p class="zip">Zip/Postal Code</p>
+                                        <div class="addressDiv">
+                                            <!-- <input type="text" class="input" maxLength="5" placeholder="Enter zip/postal code"> -->
+                                            <!-- <input type="text" class="sch-zip" placeholder="Zip*" maxlength="5" inputmode="numeric" pattern="\d{5}" 
+                                                oninput="this.value = this.value.replace(/\D/g, '').slice(0, 5)"> -->
+                                            <!-- <input type="number" class="input" min="0" max="5" required placeholder="Enter zip/postal code"> -->
+                                            
+                                            <form class="submit" action="submit" novalidate>
+                                                <input type="text" class="input" placeholder="Zip*" maxlength="5" inputmode="numeric" pattern="\d{5}" 
+                                                    oninput="this.value = this.value.replace(/\D/g, '').slice(0, 5)">
+                                                    <!-- <input type="text" class="input" placeholder="Zip*"> -->
+                                                <!-- <button type="button" id="schedule-btn" class="schedule-btn">Schedule</button> -->
+                                                 <button type="submit" id="schedule-btn" class="schedule-btn" disabled>Schedule</button>
+                                            </form>
+
+                                        </div>
+                                        <!-- <p>NOTE: Please remember, Servicing the Riverside County area: Corona, Hemet, Menifee, Moreno Valley, Murrieta, Norco, Perris, Riverside, San City, San Jacinto, Temecula, Wildomar, Winchester</p> -->
+                                     </div>
+                                     <div class="popup2">
+                                        <div class="popupDiv-flex">
+                                        <img class="appliance-head-popup" src="images/logo-transparent-png.png" alt="">
+                                        <span class="popup2-close">&times;</span>
+                                        </div>
+                                        <p class="popup-title">Select your appliance(s)</p>
+                                        
+                                        <div class="flex-container">
+                                            <div class="icon-sec">
+                                            <button class="btn-icon" value="fridge">
+                                                <!-- <li> -->
+                                            <img class="svg svg-fridge" src="images/fridge-svgrepo-com.svg" alt="">
+                                                <!-- </li> -->
+                                            </button>
+                                            </a>
+                                            <p>Fridge</p>
+                                            </div>
+                                            <div class="icon-sec">
+                                                <button class="btn-icon" value="washer">
+                                            <img class="svg svg-washer" src="images/washer-svgrepo-com.svg" alt="">
+                                                    </button>
+                                            <p>Washer</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex-container">
+                                            <div class="icon-sec">
+                                                <button class="btn-icon" value="dryer">
+                                            <img class="svg svg-dryer" src="images/dryer-svgrepo-com.svg" alt="">
+                                                    </button>
+                                            <p>Dryer</p>
+                                            </div>
+                                            <div class="icon-sec">
+                                                <button class="btn-icon" value="dishwasher">
+                                            <img class="svg svg-dishwasher" src="images/dishwasher-svgrepo-com.svg" alt="">
+                                                    </button>
+                                            <p>Dishwasher</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex-container">
+                                            <div class="icon-sec">
+                                                <button class="btn-icon" value="microwave">
+                                            <!-- <img class="svg svg-microwave" src="images/microwave-oven-equipment-svgrepo-com.svg" alt=""> -->
+                                             <img class="svg svg-microwave" src="images/microwave-svgrepo-com.svg" alt="">
+                                                    </button>
+                                            <p>Microwave</p>
+                                            </div>
+                                            <div class="icon-sec">
+                                                <button class="btn-icon" value="oven">
+                                            <img src="images/oven-svgrepo-com.svg" alt="" class="svg svg-oven">
+                                            </button>
+                                            <p>Oven</p>
+                                            </div>
+                                            <!-- <div class="icon-sec">
+                                            <img class="svg svg-cooktop" src="images/electric-stovetop-svgrepo-com.svg" alt="">
+                                            <p>Cooktop</p>
+                                            </div> -->
+                                        </div>
+
+                                        <div class="flex-container">
+                                            <div class="icon-sec">
+                                                <button class="btn-icon" value="cooktop">
+                                                <!-- <img class="svg svg-cooktop" src="images/electric-stovetop-svgrepo-com.svg" alt=""> -->
+                                                 <img class="svg svg-cooktop" src="images/cooktop-svgrepo-com.svg" alt="">
+                                                </button>
+                                                <p>Cooktop</p>
+                                            </div>
+
+                                            <div class="icon-sec">
+                                                <button class="btn-icon" value="garbage-disposal">
+                                                <!-- <img class="svg svg-disposal" src="images/trash-svgrepo-com.svg" alt=""> -->
+                                                 <img class="svg svg-disposal" src="images/garbage-disposal-svgrepo-com.svg" alt="">
+                                                </button>
+                                                <p>Garbage Disposal</p>
+                                                </div>
+
+                                        </div>
+                                        <div class="counterDiv">
+                                            <p class="counterNote counter-note">*Note: Maximum 2 appliances per call</p>
+                                        </div>
+
+                                        <div class="btn-next">
+                                            <button class="pop2_btn" disabled>Next</button>
+                                        </div>
+                                            <!-- <img class="svg svg-cooktop" src="images/electric-stovetop-svgrepo-com.svg" alt=""> -->
+                                        <!-- <p class="zip">Zip/Postal Code</p> -->
+                                     </div>
+
+                                     <div class="popup3">
+                                        <div class="popupDiv-flex">
+                                        <img class="appliance-head-popup" src="images/logo-transparent-png.png" alt="">
+                                        <span class="popup3-close">&times;</span>
+                                        </div>
+                                        <p class="popup-title">Describe your issue(s)</p>
+
+                                        <div class="appliance-container">
+                                            
+                                        </div>
+
+                                        <!-- <div class="button-div">
+
+                                        </div> -->
+                                        <!-- <button>submit</button> -->
+                                        </div>
+
+                                        <div class="popup4">
+                                            <div class="popupDiv-flex">
+                                            <img class="appliance-head-popup" src="images/logo-transparent-png.png" alt="">
+                                            <span class="popup4-close">&times;</span>
+                                            </div>
+                                            <p class="popup-title">Schedule a time that works for you</p>
+    
+                                            <div class="scheduling-container">
+                                                
+                                                <!-- <label class="container one"> -->
+                                                    <!-- One -->
+                                                    <!-- <input type="radio" checked="checked" name="radio">
+                                                    <span class="checkmark">MONDAY</span> -->
+                                                   <!-- <button class="mon-btn sch-btn" value="MONDAY">MON</button> -->
+                                                  <!-- </label>
+                                                  <label class="container two"> -->
+                                                    <!-- Two -->
+                                                    <!-- <input type="radio" name="radio">
+                                                    <span class="checkmark">TUESDAY</span> -->
+                                                    <!-- <button class="tues-btn sch-btn" value="TUESDAY">TUE</button>
+                                                  </label>
+                                                  <label class="container three"> -->
+                                                    <!-- Three -->
+                                                    <!-- <input type="radio" name="radio">
+                                                    <span class="checkmark">WEDNESDAY</span> -->
+                                                    <!-- <button class="wed-btn sch-btn" value="wednesday">WED</button>
+                                                  </label>
+                                                  <label class="container four"> -->
+                                                    <!-- Four -->
+                                                    <!-- <input type="radio" name="radio">
+                                                    <span class="checkmark">THURSDAY</span> -->
+                                                    <!-- <button class="thurs-btn sch-btn" value="thursday">THU</button>
+                                                  </label>
+                                                  <label class="container five"> -->
+                                                    <!-- Four -->
+                                                    <!-- <input type="radio" name="radio">
+                                                    <span class="checkmark">THURSDAY</span> -->
+                                                    <!-- <button class="fri-btn sch-btn" value="friday">FRI</button>
+                                                  </label> -->
+
+                                                  <!-- <body> -->
+    <div class="calendar-container">
+        <header class="calendar-header">
+            <p class="calendar-current-date"></p>
+            <div class="calendar-navigation">
+                <span id="calendar-prev" 
+                      class="material-symbols-rounded">
+                    chevron_left
+                </span>
+                <span id="calendar-next" 
+                      class="material-symbols-rounded">
+                    chevron_right
+                </span>
+            </div>
+        </header>
+
+        <div class="calendar-body">
+            <ul class="calendar-weekdays">
+                <li>Sun</li>
+                <li>Mon</li>
+                <li>Tue</li>
+                <li>Wed</li>
+                <li>Thu</li>
+                <li>Fri</li>
+                <li>Sat</li>
+            </ul>
+            <ul class="calendar-dates"></ul>
+        </div>
+    </div>
+    <!-- <script src="script.js"></script>
+
+</body> -->
+
+                                                  <select name="schedule-time" id="schedule-time" class="schedule-time">
+                                                    <option value="select" disabled selected hidden>Select Time</option>
+                                                    <option value="9am-11am">9:00am - 11:00am</option>
+                                                    <option value="11am-1pm">11:00am - 1:00pm</option>
+                                                    <option value="1pm-3pm">1:00pm - 3:00pm</option>
+                                                    <option value="3pm-5pm">3:00pm - 5:00pm</option>
+                                                  </select>
+
+                                                
+                                                  <p class="info-title">Enter your information</p>
+                                                  <form action="" class="info-form">
+                                                    <div class="first-section">
+                                                    <!-- <label for="first_name">first name</label> -->
+                                                    <input type="text" name="first_name" class="first_name" placeholder="First Name*">
+                                                    <!-- <label for="last_name">last name</label> -->
+                                                    <input type="text" name="last_name" class="last_name" placeholder="Last Name*">
+                                                    </div>
+                                                    <div class="second-section">
+                                                    <!-- <label for="address">address</label> -->
+                                                    <input type="text" name="address" class="address" placeholder="Address*">
+                                                    <!-- <label for="city">city</label> -->
+                                                     <input type="text" name="city" class="city" placeholder="City*">
+                                                    </div>
+                                                    <!-- <label for="sch-zip">zip</label> -->
+                                                     <div class="third-section">
+                                                     <input type="text" name="state" class="state" placeholder="State*">
+                                                    <input type="number" name="sch-zip" class="sch-zip" placeholder="Zip*" pattern="\d{5}" maxlength="5" inputmode="numeric" oninput="this.value = this.value.slice(0, 5)">
+                                                    </div>
+
+                                                    <div class="fourth-section">
+                                                        <input type="tel" name="c-phone" id="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" class="c-phone" placeholder="(123) 456-7890*" maxlength="14">
+                                                        <input type="email" name="email" id="email" class="email" placeholder="email*">
+                                                    </div>
+                                                    
+                                                  </form>
+
+                                            </div>
+    
+                                            <!-- <div class="button-div">
+    
+                                            </div> -->
+                                            <!-- <button>submit</button> -->
+                                            <button class="schedule_finish" disabled>SCHEDULE</button>
+                                        </div>
+
+                                        <div class="popup5">
+                                            <div class="popupDiv-flex">
+                                            <img class="appliance-head-popup" src="images/logo-transparent-png.png" alt="">
+                                            <span class="popup5-close">&times;</span>
+                                            </div>
+                                            <!-- <p class="popup-title">Thanks For scheduling the repair</p> -->
+                                             <p class="popup-title">Scheduled For:</p>
+
+                                            <!-- <p class="main-greeting">We will see you on the date and time you scheduled</p> -->
+                                                <form action="" id="emailjs-form">
+                                                <div class="center-div">
+                                                    <div class="confirm-flex">
+                                                        <span class="confirm_first fname">First name</span>
+                                                         <!-- <input type="hidden" class="confirm_first fname" name="hidden_fname"> -->
+                                                        <span class="confirm_last lname">Last name</span>
+                                                         <!-- <input type="hidden" class="confirm_last lname" name="hidden_lname"> -->
+                                                    </div>
+                                                    <div class="confirm-flex">
+                                                        <span class="confirm_address">address</span>
+                                                         <!-- <input type="hidden" class="confirm_address" name="hidden_address"> -->
+                                                        <!-- <span class="confirm_city">city</span> -->
+                                                    </div>
+                                                    <div class="confirm-flex">
+                                                        <span class="confirm_city">city</span>
+                                                         <!-- <input type="hidden" class="confirm_city" name="hidden_city"> -->
+                                                        <span class="confirm_state">state</span>
+                                                         <!-- <input type="hidden" class="confirm_state" name="hidden_state"> -->
+                                                        <!-- <span class="confirm_zip">zip</span> -->
+                                                         <span  class="confirm_zip">
+                                                            <!-- <input type="hidden" class="confirm_zip" name="hidden_zip"> -->
+                                                        <!-- <span class="confirm_phone">phone</span> -->
+                                                    </div>
+                                                    <div class="confirm-flex">
+                                                        <span class="confirm_phone">phone</span>
+                                                         <!-- <input type="hidden" class="confirm_phone" name="hidden_phone"> -->
+                                                        <span class="confirm_email">email</span>
+                                                         <!-- <input type="hidden" class="confirm_email" name="hidden_email"> -->
+                                                    </div>
+                                                </div>
+                                                <!-- <p class="confirm-type">appliance type</p>
+                                                <p class="confirm_brand">appliance brand</p>
+                                                <p class="confirm_issue">appliance issue</p> -->
+                                                <div class="confirm-flex">
+                                                    <p class="confirm_date">Scheduled for: </p>
+                                                     <!-- <p class="confirm_date"></p> -->
+                                                    <p class="confirm_time"></p>
+                                                </div>
+
+                                                <div class="appliance_type_container">
+
+                                                </div>
+
+                                                <!-- form for Emailjs submission -->
+                                                 <input type="hidden" class="hidden_fname" name="first_name">
+                                                <input type="hidden" class="hidden_lname" name="last_name">
+                                                <input type="hidden" class="hidden_address" name="address">
+                                                <input type="hidden" class="hidden_city" name="city">
+                                                <input type="hidden" class="hidden_state" name="state">
+                                                <input type="hidden" class="hidden_zip" name="zip">
+                                                <input type="hidden" class="hidden_phone" name="phone">
+                                                <input type="hidden" class="hidden_email" name="to_email">
+                                                <input type="hidden" class="hidden_date" name="scheduled_date">
+                                                <input type="hidden" class="hidden_time" name="scheduled_time">
+
+                                                <input type="hidden" class="hidden_appliance_type" name="appliance_type">
+                                                <input type="hidden" class="hidden_appliance_brand" name="appliance_brand">
+                                                <input type="hidden" class="hidden_model_number" name="model_number">
+                                                <input type="hidden" class="hidden_appliance_issue" name="appliance_issue">
+                                                <!-- <button class="finish_btn">FINISH</button> -->
+                                                 <button class="pop5_btn">Next</button>
+                                                </form>
+                                        </div>
+
+                                            <div class="popup6">
+                                                 <div class="popupDiv-flex">
+                                            <img class="appliance-head-popup" src="images/logo-transparent-png.png" alt="">
+                                            <!-- <span class="popup5-close">&times;</span> -->
+                                            </div>
+                                            <p class="popup-title">Thanks For Scheduling the Repair!</p>
+                                                <div class="thumbnail">
+                                                    <span class="faded-img_pop6 faded-all">
+                                                    <img class="finish-page-img" src="images/finish_page_img.jpg" alt="">
+                                                     <!-- <img class="finish-page-img" src="images/finish_page_img2.jpg" alt=""> -->
+                                                    </span>
+                                                </div>
+                                            <button class="finish_btn">Finish</button>
+                                            </div>

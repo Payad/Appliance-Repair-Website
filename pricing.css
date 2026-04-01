@@ -1,0 +1,132 @@
+*, *:before, *:after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.pricing-title {
+    background: linear-gradient(to right, #3fa1a8, #3fa1a7b3);
+    padding: 2rem;
+    text-align: center;
+    margin-bottom: 4rem;
+    color: #ffffff;
+    /* font-family: 'Poppins', sans-serif; */
+}
+
+/* residential/commercial title */
+.residential, .commercial {
+    text-transform: uppercase;
+    text-align: center;
+    margin: 2rem;
+    color: #3fa1a8;
+    /* font-style: italic; */
+}
+
+.commercial {
+    margin-top: 4rem;
+}
+
+.notify-price {
+    text-align: center;
+    padding: 1rem;
+    font-size: 10px;
+    font-style: italic;
+}
+
+.diagnostic-title, .labor-part-title {
+    font-size: 20px;
+    color: #3fa1a8;
+    text-align: center;
+}
+
+/* PRICES SECTION */
+.price-info {
+    display: flex;
+    flex-direction: column;
+        border-radius: 10px;
+    box-shadow: 1px 8px 20px;
+    /* margin: 5rem; */
+    margin: 1rem;
+    border: 1px solid #3fa1a8;
+    /* background: linear-gradient(45deg, black, transparent); */
+    background: linear-gradient(to right, #3fa1a8, #3fa1a7b3);
+}
+
+.price-flex {
+    display: flex;
+    color: white;
+}
+
+/* .price-span {
+    font-size: 100px;
+   
+    margin-left: 8rem;
+    
+    color: white;
+} */
+
+.price-span {
+    text-align: center;
+    margin: 1rem 0;
+    font-size: 4rem;
+    color: white;
+    padding-left: 1rem;
+    padding-top: 1rem;
+}
+
+.price-desc {
+    display: flex;
+    justify-content: center;
+    text-transform: uppercase;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+.per-app {
+    /* padding: 2rem; */
+    padding: 1rem;
+    text-align: center;
+}
+
+/* labor and parts section */
+.labor-part-title, .labor-washer-price {
+    margin-top: 5rem;
+}
+
+/* .note-part {
+    text-align: center;
+    color: white;
+    font-style: italic;
+} */
+
+.washerLabor {
+    margin-top: 2rem;
+}
+
+.allLabor {
+    margin-bottom: 2rem;
+}
+
+/* media width 768px */
+@media screen and (min-width: 768px) {
+
+    /* nav li */
+    .home-link {
+        padding-left: 1rem;
+    }
+
+    /* price span element */
+    .price-span {
+    font-size: 100px;
+   
+    margin-left: 8rem;
+    
+    /* color: white; */
+
+}
+
+.price-info {
+    width: 30rem;
+    margin: 2rem auto;
+    }
+}
